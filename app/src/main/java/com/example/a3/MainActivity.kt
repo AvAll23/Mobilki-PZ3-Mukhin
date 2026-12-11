@@ -42,6 +42,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     МобилкиПЗ3МухинTheme {
-        Greeting("Дмитрий Мухин")
+        Greeting("Дмитрий Мухин Евгеньевич")
     }
 }
